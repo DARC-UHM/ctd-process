@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "ctd-process"
+abstract: "Imports raw sensor data (CTD data), outputs a single .csv file containing the data combined and formatted for input into VARS."
+version: 1.0.0
+date-released: 2026-12-04
+authors:
+  - family-names: Godfrey
+    given-names: Robert
+    affiliation: "Deep-sea Animal Research Center, University of Hawaiʻi at Mānoa"
+    orcid: "https://orcid.org/0009-0008-2250-3270"
+  - family-names: Shin
+    given-names: Helen
+    affiliation: "Deep-sea Animal Research Center, University of Hawaiʻi at Mānoa"
+repository-code: "https://github.com/DARC-UHM/ctd-process"
+license: BSD-3-Clause
